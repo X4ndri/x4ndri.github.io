@@ -26,7 +26,8 @@ WEB3FORMS_KEY = 'c353b0c5-2b7a-4263-a0fb-f32588ce499e'
 GOOGLE_FONTS = (
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?'
-    'family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap">\n')
+    'family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&'
+    'family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">\n')
 
 # Root-absolute so the same rules work at / and at /preview/.
 FONT_FACES = """/* IBM Plex Mono, served from this domain rather than a CDN.
@@ -39,10 +40,20 @@ FONT_FACES = """/* IBM Plex Mono, served from this domain rather than a CDN.
   src:url("/assets/fonts/ibm-plex-mono-latin-600-normal.woff2") format("woff2")}
 @font-face{font-family:"IBM Plex Mono";font-style:italic;font-weight:400;font-display:swap;
   src:url("/assets/fonts/ibm-plex-mono-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;
+  src:url("/assets/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;
+  src:url("/assets/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;
+  src:url("/assets/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:italic;font-weight:400;font-display:swap;
+  src:url("/assets/fonts/ibm-plex-sans-latin-400-italic.woff2") format("woff2")}
 
 """
 
 PRELOAD = ('<link rel="preload" as="font" type="font/woff2" crossorigin\n'
+           '      href="/assets/fonts/ibm-plex-sans-latin-400-normal.woff2">\n'
+           '<link rel="preload" as="font" type="font/woff2" crossorigin\n'
            '      href="/assets/fonts/ibm-plex-mono-latin-400-normal.woff2">\n')
 
 ANALYTICS = """<!-- Analytics, with the visitor's own preference honoured before anything
